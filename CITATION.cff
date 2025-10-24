@@ -1,0 +1,35 @@
+cff-version: 1.0.1
+message: Please cite this software using these metadata.
+title: Condomínio Lorem Ipsum
+authors:
+  - family-names: de Sousa Lopes
+    given-names: Andre
+  - family-names: Alves Marques da Silveira
+    given-names: Carlos Aguinaldo 
+  - family-names: Figueiredo Pereira
+    given-names: Carolina Aguiar
+  - family-names: Abduch
+    given-names: Ivan
+  - family-names: Gonçalves de Faria
+    given-names: Pedro Araujo
+  - family-names: Alves Lima 
+    given-names: Roberta
+  - name-suffix: Professora
+    affiliation: PUC Minas
+    family-names: Alonso Veloso
+    given-names: Eveline 
+  - name-suffix: Professora
+    affiliation: PUC Minas
+    family-names: Baroni De Carvalho
+    given-names: Juliana Amaral 
+  - name-suffix: Professora
+    affiliation: PUC Minas
+    family-names: Da Mota
+    given-names: Rosilane Ribeiro
+keywords:
+  - Condomínio Lorem Ipsum
+  - Sistema de informação para a administração de condomínios residenciais
+repository-code: https://github.com/ICEI-PUC-Minas-PMV-SI/pmv-si-2024-2-pe2-t3-pmv-si-2024-2-pe2-t3-g2-condloremipsum.git
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 02/12/2024
